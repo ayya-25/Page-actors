@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MoviesHub — Aktor</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- style tag khusus halaman actors -->
+  <style>
+    .actor-grid { display:flex; gap:20px; flex-wrap:wrap; }
+    .actor-card { background: linear-gradient(180deg, rgba(255,0,0,0.03), rgba(0,0,0,0.05)); padding:12px; border-radius:8px; width:220px; border:1px solid rgba(255,0,0,0.08); }
+    .actor-name { font-weight:800; color:var(--accent-red); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="main-nav">
+      <div class="logo">MoviesHub</div>
+      <ul class="nav-list">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="movies.html">Film</a></li>
+        <li><a href="actors.html" class="active">Aktor</a></li>
+        <li><a href="reviews.html">Ulasan</a></li>
+        <li><a href="contact.html">Gabung</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="actors" aria-labelledby="actors-title">
+      <h1 id="actors-title">Actor Profiles</h1>
+      <p>Profil, penghargaan, dan filmografi aktor terkenal.</p>
+
+      <div class="actor-grid">
+        <article class="actor-card">
+          <img src="images/actor1.jpg" alt="Actor 1">
+          <h3 class="actor-name">Leonardo DiCaprio</h3>
+          <p>Notable: Inception, Revenant</p>
+        </article>
+
+        <article class="actor-card">
+          <img src="images/actor2.jpg" alt="Actor 2">
+          <h3 class="actor-name">Meryl Streep</h3>
+          <p>Notable: The Iron Lady, Sophie's Choice</p>
+        </article>
+
+        <article class="actor-card">
+          <img src="images/actor3.jpg" alt="Actor 3">
+          <h3 class="actor-name">Dhanush</h3>
+          <p>Notable: Asuran, Kaala</p>
+        </article>
+      </div>
+
+      <h2>Awards & Honors</h2>
+      <table class="data-table">
+        <thead><tr><th>Actor</th><th>Awards</th><th>Year</th></tr></thead>
+        <tbody>
+          <tr><td>Leonardo DiCaprio</td><td>Oscar, BAFTA</td><td>2016</td></tr>
+          <tr><td>Meryl Streep</td><td>3× Oscar</td><td>1980–2010s</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Selected Filmography</h2>
+      <table class="data-table">
+        <thead><tr><th>Actor</th><th>Film</th><th>Year</th></tr></thead>
+        <tbody>
+          <tr><td>Leonardo DiCaprio</td><td>Inception</td><td>2010</td></tr>
+          <tr><td>Dhanush</td><td>Asuran</td><td>2019</td></tr>
+          <tr><td>Meryl Streep</td><td>The Iron Lady</td><td>2011</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 MoviesHub</p>
+  </footer>
+</body>
+</html>
